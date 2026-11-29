@@ -24,3 +24,9 @@ services:
 volumes:
   uploads:
   mongodata:
+
+networks:
+  dokploy-network:
+    external: true
+  feature-flags-net:
+    external: true
