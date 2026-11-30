@@ -28,5 +28,5 @@ volumes:
 networks:
   dokploy-network:
     external: true
-  feature-flags-net:
+  feature-flags-srv:
     external: true
