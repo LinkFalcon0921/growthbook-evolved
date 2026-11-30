@@ -16,8 +16,8 @@ services:
       - mongo
     environment:
       - MONGODB_URI=mongodb://root:${PASSWORD:-password}@mongo:27017/growthbook?authSource=admin
-      - APP_ORIGIN=http://${HOST}:3001
-      - API_HOST=http://${HOST}:3100
+      - APP_ORIGIN=${HOST_UI}
+      - API_HOST=${HOST_API}
     volumes:
       - uploads:/usr/local/src/app/packages/back-end/uploads
     networks:
