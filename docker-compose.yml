@@ -25,6 +25,9 @@ services:
       - default
       - feature-flags-srv
       - dokploy-network
+    labels:
+      - "traefik.docker.network=dokploy-network"
+      
 volumes:
   uploads:
   mongodata:
