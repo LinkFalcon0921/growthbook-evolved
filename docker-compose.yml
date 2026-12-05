@@ -21,11 +21,11 @@ services:
     volumes:
       - uploads:/usr/local/src/app/packages/back-end/uploads
     networks:
-      - default:
+      - default
       - feature-flags-srv:
           aliases:
             - growthbook
-      - dokploy-network:
+      - dokploy-network
     labels:
       - "traefik.docker.network=dokploy-network"
       
